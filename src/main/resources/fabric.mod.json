@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "mossfarmfix",
+	"version": "${version}",
+	"name": "Moss Farm Fix",
+	"description": "Keeps moss farms and other stone generators from breaking: lava never flows down into a gap before the water that is on its way there. Only the server needs it.",
+	"authors": ["Kinggregv2"],
+	"contact": {
+		"sources": "https://github.com/MCOperatingSystem/moss-farm-fix"
+	},
+	"license": "GPL-3.0-or-later",
+	"environment": "*",
+	"mixins": ["mossfarmfix.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${minecraft}",
+		"java": ">=${java}"
+	}
+}
