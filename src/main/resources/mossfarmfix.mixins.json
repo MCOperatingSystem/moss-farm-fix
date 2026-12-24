@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "net.kinggregv.mossfarmfix.mixin",
+	"compatibilityLevel": "${java_level}",
+	"mixins": ["FlowingFluidAccessor", "FlowingFluidMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
